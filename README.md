@@ -1,2 +1,2 @@
-# Begin-to-begin-with-Python
-mes TD sur Python
+# POO Python
+TD POO sur Python
